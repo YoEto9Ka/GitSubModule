@@ -1,0 +1,15 @@
+﻿syntax = "proto3";
+
+package test_package;
+
+service Test {
+  rpc SayHello (HelloGrpcRequest) returns (HelloGrpcResponse);
+}
+
+message HelloGrpcRequest {
+  string name = 1;
+}
+
+message HelloGrpcResponse {
+  string message = 1;
+}
